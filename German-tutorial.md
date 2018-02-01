@@ -2,7 +2,7 @@
 ### Download
 Um Excel Timetable herunterzuladen, [hier](https://github.com/silas229/excel-timetable/wiki/Versions) klicken.<br>
 ![SecurityWarning #1 image](http://www.silas229.de/lib/img/timetable/de/01.png)<br>
-Nach dem Öffnen der heruntergeladenen Datei bei der Sicherheitswarnung auf `Inhalte aktivieren` klicken.
+Nach dem Öffnen der heruntergeladenen Datei bei der Sicherheitswarnung auf `Inhalt aktivieren` klicken.
 
 ## Bedienung
 ### AutoFill-Vorschläge
