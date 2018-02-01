@@ -23,5 +23,5 @@ Stunden | 8 | 8 | 10 | 10 | Alle
 Doppelstunden | Ja | Nein | Ja | Nein | Versionen
 
 # Compatiblity
-<img src="http://silas229.de/lib/img/flags/en.png"> Excel Timetable is on Windows and macOS compativle with Microsoft™ Excel™ 2007 or higher. useful features. Tested successfully on Excel 2017, 2013 and 2016.<br>
+<img src="http://silas229.de/lib/img/flags/en.png"> Excel Timetable is on Windows and macOS compatible with Microsoft™ Excel™ 2007 or higher. useful features. Tested successfully on Excel 2017, 2013 and 2016.<br>
 <img src="http://silas229.de/lib/img/flags/de.png"> Excel Timetable ist auf Windows und macOS kompatibel mit Microsoft® Excel® 2007 oder höher. Es wurde erfolgreich auf Excel® 2007, 2013 und 2016 getestet.<br>
