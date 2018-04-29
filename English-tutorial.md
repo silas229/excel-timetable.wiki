@@ -1,5 +1,5 @@
 ## Installation
-For download Excel Timetable click [here](https://github.com/silas229/excel-timetable/wiki/Versions).<br>
+To download Excel Timetable click [here](https://github.com/silas229/excel-timetable/wiki/Versions).<br>
 ![SecurityWarning #1 image](http://www.silas229.de/lib/img/timetable/en/01.png)<br>
 After opening the downloaded file, click on `Enable Content` in the security warning.
 
